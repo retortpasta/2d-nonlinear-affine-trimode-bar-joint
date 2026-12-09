@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this unrefereed research note using the metadata below."
+title: "Explicit 2D Periodic Nonlinear Affine Trimode Bar-Joint Metamaterial"
+type: software
+authors:
+  - family-names: Saito
+    given-names: Yusuke
+date-released: 2026-12-09
+repository-code: "https://github.com/retortpasta/2d-nonlinear-affine-trimode-bar-joint"
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Saito
+      given-names: Yusuke
+  title: "Explicit 2D Periodic Nonlinear Affine Trimode Bar-Joint Metamaterial"
+  year: 2026
+  month: 12
+  url: "https://github.com/retortpasta/2d-nonlinear-affine-trimode-bar-joint/blob/main/paper/main.pdf"

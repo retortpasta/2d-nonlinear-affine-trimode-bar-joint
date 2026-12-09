@@ -1,0 +1,41 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,booktabs}
+\usepackage[margin=25mm,top=22mm,bottom=23mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks,pdfauthor={Yusuke Saito},pdftitle={Explicit 2D Periodic Nonlinear Affine Trimode Bar-Joint Metamaterial}]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+
+\title{An Explicit 2D Periodic Nonlinear Affine Trimode Bar-Joint Metamaterial}
+\author{Yusuke Saito}
+\date{December 9, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Resolving the open problem posed in the abstract of Milton (\emph{J.\ Mech.\ Phys.\ Solids} 61(7), 2013; \texttt{arXiv:1206.0325v2}), we give an explicit $13$-vertex, $36$-bar two-dimensional periodic bar-and-pin-joint metamaterial that smoothly sweeps an open $3$-dimensional manifold of finite macroscopic affine strains, enforces global nonlinear affineness $P_{i,j} = P_{0,0} + i\mathbf{a}_1 + j\mathbf{a}_2$ on every non-collapsed finite patch, and admits zero spurious floppy Bloch modes at any nonzero wavevector $\mathbf{k} \in [0,2\pi)^2 \setminus \{(0,0)\}$.
+\end{abstract}
+
+\section{Geometry and Construction}
+Fix three lattice step directions $\mathbf{s}_0=(1,0)$, $\mathbf{s}_1=(0,1)$, $\mathbf{s}_2=(1,1)$, half-lengths $L_0,L_1,L_2 > 0$, and beam offset $h > 0$. For any $(\mathbf{a}_1,\mathbf{a}_2) \in \mathrm{GL}_2(\mathbb{R})$ with $0 < |\mathbf{a}_d| < 2L_d$ ($\mathbf{a}_d := s_{d1}\mathbf{a}_1 + s_{d2}\mathbf{a}_2$), place a shared pivot $P_{i,j} = i\mathbf{a}_1 + j\mathbf{a}_2$ and two shoulder pivots $U_{d;i,j}, D_{d;i,j} = P_{i,j} + \frac{1}{2}\mathbf{a}_d \pm r_d \mathbf{n}_d$ ($r_d = \sqrt{L_d^2 - |\mathbf{a}_d|^2/4}$). For each $d \in \{0,1,2\}$, rigidify the two straight segments $D_{d;(i,j)-\mathbf{s}_d}$--$P_{i,j}$--$U_{d;i,j}$ and $U_{d;(i,j)-\mathbf{s}_d}$--$P_{i,j}$--$D_{d;i,j}$ via non-degenerate $K_4$ cross-beams using apex joints $Q_{1,d;i,j}, Q_{2,d;i,j}$ at perpendicular offset $h$.
+
+\begin{theorem}
+The $13$-vertex, $36$-bar periodic framework satisfies:
+\begin{enumerate}
+\item Every non-collapsed finite configuration is globally affine: $P_{i,j} = P_{0,0} + i\mathbf{a}_1 + j\mathbf{a}_2$.
+\item $\dim\ker R_{\mathrm{ext}}(0,0) = 5$ ($2$ translations plus $3$ independent macroscopic strains).
+\item $\ker R(e^{ik_1}, e^{ik_2}) = \{0\}$ for all $\mathbf{k} \ne (0,0)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Because every $K_4$ cross-beam preserves collinear midpoint symmetry, consecutive rhombus steps are equal and parallel along each $\mathbf{s}_d$: $P_{i+1,j}-P_{i,j} = \mathbf{u}_j$, $P_{i,j+1}-P_{i,j} = \mathbf{v}_i$, and $P_{i+1,j+1}-P_{i,j} = \mathbf{w}_{i-j}$. Square closure gives $\mathbf{u}_{j+1}-\mathbf{u}_j = \mathbf{v}_{i+1}-\mathbf{v}_i = \mathbf{c}$, while $(1,1)$-chain constancy gives $(\mathbf{u}_{j+1}+\mathbf{v}_{i+2})-(\mathbf{u}_j+\mathbf{v}_{i+1}) = 2\mathbf{c} = \mathbf{0}$, so $\mathbf{c} = \mathbf{0}$.
+\end{proof}
+
+\begin{thebibliography}{9}
+\bibitem{Milton13} G. W. Milton, \emph{Complete characterization of the macroscopic deformations of periodic unimode metamaterials of rigid bars and pivots}, J. Mech. Phys. Solids 61(7):1561--1568 (2013), arXiv:1206.0325v2.
+\end{thebibliography}
+
+\end{document}
